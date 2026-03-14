@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/noche-estrellada-van",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a noche-estrellada-van",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/noche-estrellada-van.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://inuchat.net/es/noche-estrellada-van-gogh/"
+    },
+    "homepage": "https://inuchat.net/es/noche-estrellada-van-gogh/"
+}
